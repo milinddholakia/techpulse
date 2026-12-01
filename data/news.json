@@ -1,5 +1,653 @@
 [
   {
+    "id": "rss-7541640",
+    "title": "Mercedes-Benz is partnering with Meta to better integrate smart glasses with your car",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "security",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Mercedes-Benz announced a \"strategic collaboration\" with Meta today with the goal of improving how smart glasses integrate and work with a vehicle's infotainment system. The partnership will initially focus on streamlining audio-based interactions between a driver wearing Meta smart glasses and Mercedes-Benz vehicles featuring a front passenger display running the automaker's MB.OS operating system.",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by The Verge. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/tech/1048085/meta-mercedes-benz-partnership-ai-glasses-audio-integration"
+      }
+    ]
+  },
+  {
+    "id": "rss-4601652",
+    "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks today as part of his testimony on Capitol Hill, where lawmakers will question him over the national security concerns posed by his relationship with the former Megaspeed",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+      }
+    ]
+  },
+  {
+    "id": "rss-8102494",
+    "title": "Cyber Monday is over, but some great deals haven’t ended yet",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Just as Black Friday deals materialized days before the annual shopping bonanza, not every deal has disappeared at once following Cyber Monday. However, there are significantly fewer available today, and the deals remaining typically aren’t happening at the same wide range of retailers. While far from being the last call for holiday deals (Black Friday’s",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026"
+      }
+    ]
+  },
+  {
+    "id": "rss-7898996",
+    "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "hardware",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on the ground into a package that's one-third of the space, built for cableless,",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Hardware engineering breakdown examines advanced fabrication nodes, memory bandwidth constraints (HBM3e/CXL), thermal design power (TDP), and interconnect scale-out fabrics detailed in The Verge's report.",
+    "industryImpact": "Impacts hyperscale datacenter procurement cycles, silicon supply chains, and compute cluster efficiency across frontier AI labs.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+      }
+    ]
+  },
+  {
+    "id": "rss-8860857",
+    "title": "GTA VI is so big that I keep discovering new things even after beating it",
+    "category": "Cybersecurity & Safety",
+    "categoryColor": "#ef4444",
+    "badge": "🛡 Security",
+    "diagramHint": "security",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn't technically a weapon, the booze didn't immediately alert the guards, and the player was able to use this lax security to pounce, tossing bottles at",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Threat Vector",
+        "value": "Adversarial / Exploitation"
+      },
+      {
+        "label": "Defense Tier",
+        "value": "Immediate Mitigation"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by The Verge. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets"
+      }
+    ]
+  },
+  {
+    "id": "hn-50705136",
+    "title": "CrowdGPT – A Collaboratively Trained AI",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://www.crowdgpt.net/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Currently trending #1 on Hacker News with 556 points and 209 in-depth community comments exploring implementation edge cases and developer adoption.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "556+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "209+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://www.crowdgpt.net/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50705136"
+      }
+    ]
+  },
+  {
+    "id": "hn-50714945",
+    "title": "Advent of Code 2026",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://adventofcode.com/2026",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Currently trending #1 on Hacker News with 434 points and 196 in-depth community comments exploring implementation edge cases and developer adoption.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "434+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "196+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://adventofcode.com/2026"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50714945"
+      }
+    ]
+  },
+  {
+    "id": "hn-50707904",
+    "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+    "category": "Quantum & Frontier",
+    "categoryColor": "#8b5cf6",
+    "badge": "🔬 Frontier",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Contribute to anthropics/formal-math development by creating an account on GitHub.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "299+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "155+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Fault-Tolerant Qubits"
+      },
+      {
+        "label": "Advantage",
+        "value": "Exponential Speedup"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50707904"
+      }
+    ]
+  },
+  {
+    "id": "hn-50710269",
+    "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://blog.cloudflare.com/open-clairic/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "251+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "49+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://blog.cloudflare.com/open-clairic/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50710269"
+      }
+    ]
+  },
+  {
+    "id": "hn-50714812",
+    "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Fake apps pass Apple",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "212+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "95+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50714812"
+      }
+    ]
+  },
+  {
+    "id": "hn-50709585",
+    "title": "Post-quantum cryptography is still safe",
+    "category": "Reasoning & LLMs",
+    "categoryColor": "#3b82f6",
+    "badge": "🔥 Breakthrough",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://blog.cloudflare.com/pq-is-still-safe/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and Internet connections are still safe.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "202+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "36+ comments"
+      },
+      {
+        "label": "Model Focus",
+        "value": "Frontier Reasoning"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Open / API"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50709585"
+      }
+    ]
+  },
+  {
+    "id": "hn-50713966",
+    "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "190+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "140+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50713966"
+      }
+    ]
+  },
+  {
+    "id": "hn-50713581",
+    "title": "Show HN: A GUI for polishing the text your coding agent writes",
+    "category": "Reasoning & LLMs",
+    "categoryColor": "#3b82f6",
+    "badge": "🔥 Breakthrough",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://draftmux.raine.dev/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "135+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "51+ comments"
+      },
+      {
+        "label": "Model Focus",
+        "value": "Frontier Reasoning"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Open / API"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://draftmux.raine.dev/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50713581"
+      }
+    ]
+  },
+  {
+    "id": "hn-50688056",
+    "title": "The Exponential Rise of Agent Instruction Files",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "The number of AGENTS.md files on GitHub grew about 70-fold in fifteen months, but nothing makes coding agents follow the rules written in them.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "60+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "37+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://homes.cs.washington.edu/~reshabh/posts/exponential-rise-of-agent-instruction-files.html"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50688056"
+      }
+    ]
+  },
+  {
+    "id": "hn-50701614",
+    "title": "Finding and fixing Android memory leaks with Perfetto, SQL, and AI agents",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://perfetto.dev/blog/hunting-android-memory-leaks",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "From interactive dominator flamegraphs and warehouse-scale BigTrace queries to AI coding agents that trace a retained heap object straight to the buggy line of Kotlin and write the regression test.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "11+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "2+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://perfetto.dev/blog/hunting-android-memory-leaks"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50701614"
+      }
+    ]
+  },
+  {
+    "id": "hn-50715415",
+    "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+    "category": "Reasoning & LLMs",
+    "categoryColor": "#3b82f6",
+    "badge": "🔥 Breakthrough",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://gomodel.enterpilot.io/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Open-source AI gateway written in Go. One OpenAI- and Anthropic-compatible endpoint for 38 providers - aliases, scoped workflows, caching, failover, budgets, audit logs, and usage tracking.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "6+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "1+ comments"
+      },
+      {
+        "label": "Model Focus",
+        "value": "Frontier Reasoning"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Open / API"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://gomodel.enterpilot.io/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50715415"
+      }
+    ]
+  },
+  {
     "id": "rss-1089590",
     "title": "The best Cyber Monday deals you can already shop",
     "category": "Tech & AI",
@@ -335,622 +983,6 @@
       {
         "label": "Hacker News Discussion",
         "url": "https://news.ycombinator.com/item?id=50694304"
-      }
-    ]
-  },
-  {
-    "id": "hn-50693617",
-    "title": "Self-hosted software development factory",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "How I vibe-coded a remote, agentic, fully self-hosted, software development factory.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "169+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "71+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50693617"
-      }
-    ]
-  },
-  {
-    "id": "hn-50635246",
-    "title": "New York Ban AI Chatbot Toys for 5 Years",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Governor Hochul signed a bill establishing a five-year pause on AI chatbot toys.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "139+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "96+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50635246"
-      }
-    ]
-  },
-  {
-    "id": "rss-9792515",
-    "title": "A tech girlie’s Black Friday guide to fabulous nails",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "hardware",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these nails. The answer: I buy them in bulk on various shopping holidays like Black Friday, Cyber Monday, and Amazon’s various Prime",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Hardware engineering breakdown examines advanced fabrication nodes, memory bandwidth constraints (HBM3e/CXL), thermal design power (TDP), and interconnect scale-out fabrics detailed in The Verge's report.",
-    "industryImpact": "Impacts hyperscale datacenter procurement cycles, silicon supply chains, and compute cluster efficiency across frontier AI labs.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday"
-      }
-    ]
-  },
-  {
-    "id": "rss-1848930",
-    "title": "Samsung is testing a feature that changes the angle of photos you’ve already taken",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Android Authority found code in the beta for One UI 9.5 referring to a feature called Recompose that might let you change the angle of a photo after you've taken it. The code is part of Samsung's Photo Editor app and builds on the existing Move tool. Users would be able to toggle between Move",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera"
-      }
-    ]
-  },
-  {
-    "id": "rss-1113429",
-    "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra ​Modi's Bharatiya Janata Party (BJP) and censoring Congress party",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices"
-      }
-    ]
-  },
-  {
-    "id": "hn-50676390",
-    "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study",
-    "category": "Reasoning & LLMs",
-    "categoryColor": "#3b82f6",
-    "badge": "🔥 Breakthrough",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 961 points and 375 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "961+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "375+ comments"
-      },
-      {
-        "label": "Model Focus",
-        "value": "Frontier Reasoning"
-      },
-      {
-        "label": "Ecosystem",
-        "value": "Open / API"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50676390"
-      }
-    ]
-  },
-  {
-    "id": "hn-50678901",
-    "title": "Silently degrading the model's capabilities is sabotage",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "@edwinarbus Silently degrading the model’s capabilities on developer tasks that compete with your company’s work IS sabotage. That’s the straight up definition of sabotage. It’s distinct from prompt refusals with clear disclosure of anticompetitive purpose, which is merely shitty.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "799+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "322+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50678901"
-      }
-    ]
-  },
-  {
-    "id": "hn-50629853",
-    "title": "The M-Vave FM-1 FM Synthesizer and the Success of Open Source",
-    "category": "Open Source & Web",
-    "categoryColor": "#ec4899",
-    "badge": "🌐 Open Tech",
-    "diagramHint": "security",
-    "source": "Hacker News",
-    "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "The M-Vave FM-1 Synthesizer is a small synthesizer with silicone keys and a small 2.7cm colour display. It is designed around reproducing the sound of the Yamaha DX7, which is a synthesizer that was used in a lot of popular music throughout the 80s.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "8+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "0+ comments"
-      },
-      {
-        "label": "Execution",
-        "value": "Zero-Egress Client"
-      },
-      {
-        "label": "License",
-        "value": "Permissive / Apache 2.0"
-      }
-    ],
-    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
-    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50629853"
-      }
-    ]
-  },
-  {
-    "id": "rss-4643107",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of RAM and 512GB of storage starting at $999 ($300 off) for Black Friday, which is the lowest",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale"
-      }
-    ]
-  },
-  {
-    "id": "rss-4451504",
-    "title": "The absolute best Black Friday deals you can still get",
-    "category": "Robotics & Physical AI",
-    "categoryColor": "#06b6d4",
-    "badge": "🤖 Physical AI",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless earbuds, TVs, robot vacuums, and so much more. We can’t guarantee a deal you’ve had your eye on will last through Cyber",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Control",
-        "value": "VLA Foundation Policy"
-      },
-      {
-        "label": "Autonomy",
-        "value": "Multi-Hour Shifts"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas"
-      }
-    ]
-  },
-  {
-    "id": "rss-4761761",
-    "title": "The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Black Friday is entering the evening, which means one of the best times of the year to save some cash on a new pair of AirPods or the latest Apple Watch is coming to a close. After all, the holiday savings can help offset the unfortunate price hikes from earlier this year, when Apple raised",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026"
-      }
-    ]
-  },
-  {
-    "id": "rss-7398619",
-    "title": "The best robot vacuums we’ve tested are up to 60 percent off for Black Friday",
-    "category": "Robotics & Physical AI",
-    "categoryColor": "#06b6d4",
-    "badge": "🤖 Physical AI",
-    "diagramHint": "security",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Black Friday is here, and if you want a little help keeping your floors clean this holiday season, now is a great time to pick up a robot vacuum. Some of the best models we’ve tested over the last year or two are on sale for up to 60 percent off, whether you’re after a",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Control",
-        "value": "VLA Foundation Policy"
-      },
-      {
-        "label": "Autonomy",
-        "value": "Multi-Hour Shifts"
-      }
-    ],
-    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by The Verge. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
-    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026"
-      }
-    ]
-  },
-  {
-    "id": "rss-96632",
-    "title": "Sony’s 1000XM4C headphones are a Black Friday bargain at $198",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "reasoning",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Instead of purely looking forward with its headphone designs, Sony went back to its popular WH-1000XM4 design and made some improvements to make it even better. The 2026 version, called the WH-1000XM4C, sounds nearly as good as the pricier XM6 model (currently $348), but is down to $198 during Black Friday at Amazon, Best Buy,",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in The Verge's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale"
-      }
-    ]
-  },
-  {
-    "id": "rss-9948089",
-    "title": "Yooka-Laylee’s free upgrade is skipping Xbox",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Playtronic Games is getting ready to launch Yooka-Laylee and the Impossible Lair: Definitive Edition as a free update on PlayStation 5, Switch 2, and PC on December 15th. Unfortunately for Xbox owners, the developer says it \"can't commit to any additional platforms for the foreseeable future.\" In a statement posted on X, Playtronic said that",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox"
-      }
-    ]
-  },
-  {
-    "id": "hn-50672565",
-    "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 340 points and 134 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "340+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "134+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://research.google/blog/supercharging-transformer-residual-connections/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50672565"
-      }
-    ]
-  },
-  {
-    "id": "hn-50662313",
-    "title": "Citroën Hydraulic System",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 184 points and 57 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "184+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "57+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://www.citroenet.org.uk/miscellaneous/hydraulics/hydraulics-1.html"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50662313"
       }
     ]
   }
