@@ -1,5 +1,653 @@
 [
   {
+    "id": "rss-1527705",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. On January 6th, 2027, it's overhauling its Terms of Service to",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
+      }
+    ]
+  },
+  {
+    "id": "rss-3251928",
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including former Apple CEO Tim Cook, AMD CEO Lisa Su, Broadcom CEO Hock Tan, and Qualcomm CEO Cristiano Amon, at the groundbreaking ceremony in Phoenix.",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm"
+      }
+    ]
+  },
+  {
+    "id": "rss-2129568",
+    "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\" Just one day earlier, Trump told The New York Times that \"Republicans should",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth"
+      }
+    ]
+  },
+  {
+    "id": "rss-4392227",
+    "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale"
+      }
+    ]
+  },
+  {
+    "id": "rss-5663469",
+    "title": "Jensen Huang’s testimony does not compute",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute"
+      }
+    ]
+  },
+  {
+    "id": "hn-50762585",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "category": "Quantum & Frontier",
+    "categoryColor": "#8b5cf6",
+    "badge": "🔬 Frontier",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://an.dywa.ng/ecc.html",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "The NSA announced “recent discoveries that impact the security of some cryptographic systems currently in use”1, namely elliptic curve cryptography (ECC)23. This discovery is separate from the galactic quantum attack4 on module lattice post-quantum cryptography (PQC) on Monday, and it does not affect RSA5.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "869+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "599+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Fault-Tolerant Qubits"
+      },
+      {
+        "label": "Advantage",
+        "value": "Exponential Speedup"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://an.dywa.ng/ecc.html"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50762585"
+      }
+    ]
+  },
+  {
+    "id": "hn-50757517",
+    "title": "Intellectual Debt After Generative AI",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "hardware",
+    "source": "Hacker News",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Who bears the cost when people and institutions stop cultivating real expertise?",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "563+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "383+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Hardware engineering breakdown examines advanced fabrication nodes, memory bandwidth constraints (HBM3e/CXL), thermal design power (TDP), and interconnect scale-out fabrics detailed in Hacker News's report.",
+    "industryImpact": "Impacts hyperscale datacenter procurement cycles, silicon supply chains, and compute cluster efficiency across frontier AI labs.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50757517"
+      }
+    ]
+  },
+  {
+    "id": "hn-50762368",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://cleanyour.tv",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Your TV, minus the ads. Debloat any Android TV or Google TV over Wi-Fi and swap the ad-filled home screen for a clean Apple TV-style launcher. No root, fully reversible.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "503+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "170+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://cleanyour.tv"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50762368"
+      }
+    ]
+  },
+  {
+    "id": "hn-50767100",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "category": "Quantum & Frontier",
+    "categoryColor": "#8b5cf6",
+    "badge": "🔬 Frontier",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly disclose recent discoveries that impact the security of some cryptographic systems currently in use.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "403+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "181+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Fault-Tolerant Qubits"
+      },
+      {
+        "label": "Advantage",
+        "value": "Exponential Speedup"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50767100"
+      }
+    ]
+  },
+  {
+    "id": "hn-50758542",
+    "title": "An OS with no threads: The Actor Model",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "If you read my last post, you know that I’m making my own OS, DbgOS. If you haven’t read that, the short version is that I’m making an OS from scratch in Rust so I can try different ideas in OS design and learn new things by making strange choices. This time I want to talk about the decisions around how the OS deals with concurrency.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "326+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "144+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://www.timdbg.com/posts/dbgos-actor-model/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50758542"
+      }
+    ]
+  },
+  {
+    "id": "hn-50765700",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "Hacker News",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "166+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "82+ comments"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from Hacker News highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50765700"
+      }
+    ]
+  },
+  {
+    "id": "hn-50764457",
+    "title": "Open Source Volumetric Capture",
+    "category": "Open Source & Web",
+    "categoryColor": "#ec4899",
+    "badge": "🌐 Open Tech",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://ritmps.github.io/chumps/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "An Open Source Volumetric Capture System for Production Applications using Raspberry Pi nodes and stereo/time-of-flight depth cameras.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "154+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "1+ comments"
+      },
+      {
+        "label": "Execution",
+        "value": "Zero-Egress Client"
+      },
+      {
+        "label": "License",
+        "value": "Permissive / Apache 2.0"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://ritmps.github.io/chumps/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50764457"
+      }
+    ]
+  },
+  {
+    "id": "hn-50769304",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "category": "Open Source & Web",
+    "categoryColor": "#ec4899",
+    "badge": "🌐 Open Tech",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://tinybrowser.ericc.ch/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "A headless web browser for AI agents and automated tools in a single ~19 MB Rust binary.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "99+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "43+ comments"
+      },
+      {
+        "label": "Execution",
+        "value": "Zero-Egress Client"
+      },
+      {
+        "label": "License",
+        "value": "Permissive / Apache 2.0"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://tinybrowser.ericc.ch/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50769304"
+      }
+    ]
+  },
+  {
+    "id": "hn-50770393",
+    "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+    "category": "Open Source & Web",
+    "categoryColor": "#ec4899",
+    "badge": "🌐 Open Tech",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://bspicesim.com/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "70+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "24+ comments"
+      },
+      {
+        "label": "Execution",
+        "value": "Zero-Egress Client"
+      },
+      {
+        "label": "License",
+        "value": "Permissive / Apache 2.0"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://bspicesim.com/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50770393"
+      }
+    ]
+  },
+  {
+    "id": "hn-50770896",
+    "title": "NSA, NIST, and post-quantum cryptography",
+    "category": "Quantum & Frontier",
+    "categoryColor": "#8b5cf6",
+    "badge": "🔬 Frontier",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://blog.cr.yp.to/20220805-nsa.html",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Currently trending #1 on Hacker News with 10 points and 2 in-depth community comments exploring implementation edge cases and developer adoption.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "10+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "2+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Fault-Tolerant Qubits"
+      },
+      {
+        "label": "Advantage",
+        "value": "Exponential Speedup"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://blog.cr.yp.to/20220805-nsa.html"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50770896"
+      }
+    ]
+  },
+  {
+    "id": "hn-50770970",
+    "title": "Google Play Integrity locks out alternative operating systems",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "10+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "0+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50770970"
+      }
+    ]
+  },
+  {
     "id": "rss-4642411",
     "title": "Silicon Valley, is this your king?",
     "category": "AI Hardware & Chips",
@@ -335,654 +983,6 @@
       {
         "label": "Hacker News Discussion",
         "url": "https://news.ycombinator.com/item?id=50748168"
-      }
-    ]
-  },
-  {
-    "id": "hn-50747624",
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Contribute to MiniMax-AI/MiniMax-M4 development by creating an account on GitHub.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "400+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "144+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://github.com/MiniMax-AI/MiniMax-M4"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50747624"
-      }
-    ]
-  },
-  {
-    "id": "hn-50750276",
-    "title": "Post-quantum key exchange in Tailscale v1.106",
-    "category": "Quantum & Frontier",
-    "categoryColor": "#8b5cf6",
-    "badge": "🔬 Frontier",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://tailscale.com/blog/pqc-key-exchange",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "290+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "48+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Fault-Tolerant Qubits"
-      },
-      {
-        "label": "Advantage",
-        "value": "Exponential Speedup"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://tailscale.com/blog/pqc-key-exchange"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50750276"
-      }
-    ]
-  },
-  {
-    "id": "hn-50745164",
-    "title": "All software sucks (2007)",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://harmful.cat-v.org/software/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 185 points and 213 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "185+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "213+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://harmful.cat-v.org/software/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50745164"
-      }
-    ]
-  },
-  {
-    "id": "hn-50706368",
-    "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://playground.archlang.uk/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Live playground for ArchLang — a small language that compiles to professional SVG floor plans. CodeMirror 6 editor with syntax highlighting and inline lint.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "182+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "57+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://playground.archlang.uk/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50706368"
-      }
-    ]
-  },
-  {
-    "id": "hn-50751970",
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "category": "Reasoning & LLMs",
-    "categoryColor": "#3b82f6",
-    "badge": "🔥 Breakthrough",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "172+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "38+ comments"
-      },
-      {
-        "label": "Model Focus",
-        "value": "Frontier Reasoning"
-      },
-      {
-        "label": "Ecosystem",
-        "value": "Open / API"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50751970"
-      }
-    ]
-  },
-  {
-    "id": "hn-50751763",
-    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-    "category": "Quantum & Frontier",
-    "categoryColor": "#8b5cf6",
-    "badge": "🔬 Frontier",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Suppose that it is announced tomorrow that quantum computers are available, and bad actors already have access to them and are able to use them to steal users’ funds. Preventing such a scenario is the goal of quantum-res…",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "124+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "38+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Fault-Tolerant Qubits"
-      },
-      {
-        "label": "Advantage",
-        "value": "Exponential Speedup"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50751763"
-      }
-    ]
-  },
-  {
-    "id": "hn-50752625",
-    "title": "Honeypots that hack the hacking agent back",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://github.com/NebuSec/ArtexPot",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Honeypots that hack the hacking agent back. Contribute to NebuSec/ArtexPot development by creating an account on GitHub.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "27+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "10+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://github.com/NebuSec/ArtexPot"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50752625"
-      }
-    ]
-  },
-  {
-    "id": "hn-50754860",
-    "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "I Quit My Big Tech Job to Build with AI. Here's What I Learned.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "18+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "5+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://drawsolve.com/blog/building-with-ai"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50754860"
-      }
-    ]
-  },
-  {
-    "id": "hn-50754649",
-    "title": "The post-quantum right answers for December 2026",
-    "category": "Quantum & Frontier",
-    "categoryColor": "#8b5cf6",
-    "badge": "🔬 Frontier",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "6+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "1+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Fault-Tolerant Qubits"
-      },
-      {
-        "label": "Advantage",
-        "value": "Exponential Speedup"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50754649"
-      }
-    ]
-  },
-  {
-    "id": "rss-1017824",
-    "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
-    "category": "Reasoning & LLMs",
-    "categoryColor": "#3b82f6",
-    "badge": "🔥 Breakthrough",
-    "diagramHint": "reasoning",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Google is launching Gemini 4 Live, the latest version of its voice AI model that the company says can respond three times faster than the previous generation. As part of this update, Google is rolling out a \"proactive video\" option to developers, which allows the AI chatbot to analyze a live camera feed or screen",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Model Focus",
-        "value": "Frontier Reasoning"
-      },
-      {
-        "label": "Ecosystem",
-        "value": "Open / API"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in The Verge's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-      }
-    ]
-  },
-  {
-    "id": "rss-1308011",
-    "title": "Jensen Huang’s 11-hour crash course on how to lose friends and alienate Congress",
-    "category": "Tech Leadership & Governance",
-    "categoryColor": "#f59e0b",
-    "badge": "🏛 Governance",
-    "diagramHint": "governance",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Jensen Huang has previously managed to dazzle a once-skeptical Donald Trump, based on the president's own telling. But 11 hours in a room on Capitol Hill produced unsatisfying results for four of his sharpest critics investigating Nvidia's compliance with US export controls and other national security concerns. House Foreign Affairs Committee Chair Brian Mast (R-FL),",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Corporate Focus",
-        "value": "Executive Governance"
-      },
-      {
-        "label": "Market Impact",
-        "value": "Capital & Strategic Realignment"
-      }
-    ],
-    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
-    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/policy/1048879/jensen-huang-tim-teter-nvidia-congress"
-      }
-    ]
-  },
-  {
-    "id": "rss-9753016",
-    "title": "Want to do your own peptide research? There’s a data problem",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. Opt in for Optimizer here. Show me the data.",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/column/1048823/optimizer-gray-market-peptide-data-gap"
-      }
-    ]
-  },
-  {
-    "id": "rss-2662598",
-    "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled realistic AI content\" ineligible to appear in recommendations. The new image labeling rule",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked"
-      }
-    ]
-  },
-  {
-    "id": "rss-3223057",
-    "title": "The latest deals on iPads have erased their price increases",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new 8-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late June price increases.",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple"
-      }
-    ]
-  },
-  {
-    "id": "hn-50730738",
-    "title": "NSA advises immediate transition to post-quantum cryptography",
-    "category": "Quantum & Frontier",
-    "categoryColor": "#8b5cf6",
-    "badge": "🔬 Frontier",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 1286 points and 753 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "1286+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "753+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Fault-Tolerant Qubits"
-      },
-      {
-        "label": "Advantage",
-        "value": "Exponential Speedup"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50730738"
-      }
-    ]
-  },
-  {
-    "id": "hn-50726701",
-    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://deepmind.google/models/gemma/cellgemma/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 552 points and 108 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "552+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "108+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://deepmind.google/models/gemma/cellgemma/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50726701"
       }
     ]
   }
