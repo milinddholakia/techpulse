@@ -1,5 +1,255 @@
 [
   {
+    "id": "rss-4853967",
+    "title": "Confirmed: Acer and Best Buy’s $1,300 gaming handheld price was too good to be true",
+    "category": "AI Hardware & Chips",
+    "categoryColor": "#10b981",
+    "badge": "⚡️ Hardware",
+    "diagramHint": "hardware",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Were you excited by the possibility of getting today's best handheld gaming processor for $1,300 from Acer, instead of the $1,800 you'd pay for an Intel G3 Extreme-equipped MSI? I'm afraid that's not in the cards - turns out only Acer's first shipment of the Acer Predator Atlas 8, which sold out basically instantly, was",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Fabrication",
+        "value": "Advanced Node"
+      },
+      {
+        "label": "Efficiency",
+        "value": "High FLOPS/Watt"
+      }
+    ],
+    "technicalDeepDive": "Hardware engineering breakdown examines advanced fabrication nodes, memory bandwidth constraints (HBM3e/CXL), thermal design power (TDP), and interconnect scale-out fabrics detailed in The Verge's report.",
+    "industryImpact": "Impacts hyperscale datacenter procurement cycles, silicon supply chains, and compute cluster efficiency across frontier AI labs.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/games/1051715/acer-best-buy-atlas-8-handheld-price-hike"
+      }
+    ]
+  },
+  {
+    "id": "hn-50796504",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Currently trending #1 on Hacker News with 378 points and 341 in-depth community comments exploring implementation edge cases and developer adoption.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "378+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "341+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://news.ycombinator.com/item?id=50796504"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50796504"
+      }
+    ]
+  },
+  {
+    "id": "hn-50799662",
+    "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://cohere.com/blog/transcribe-2",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Currently trending #1 on Hacker News with 371 points and 109 in-depth community comments exploring implementation edge cases and developer adoption.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "371+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "109+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://cohere.com/blog/transcribe-2"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50799662"
+      }
+    ]
+  },
+  {
+    "id": "hn-50803268",
+    "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "Hacker News",
+    "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "262+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "140+ comments"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from Hacker News highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50803268"
+      }
+    ]
+  },
+  {
+    "id": "hn-50805459",
+    "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://carol-lyh.github.io/Jeveration/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Jeveration lets a frozen vision-language model return a whole 512 px image as one decision in a single forward pass, in 78 ms on one H200. One checkpoint covers text-to-image, image-to-image and dense prediction.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "36+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "3+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://carol-lyh.github.io/Jeveration/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50805459"
+      }
+    ]
+  },
+  {
+    "id": "hn-50805124",
+    "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+    "category": "Robotics & Physical AI",
+    "categoryColor": "#06b6d4",
+    "badge": "🤖 Physical AI",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Build agent workflows end to end at Zeit AI (YC S24): own what you ship, work directly with customers, and figure out how agents and people work together. Full-stack TypeScript.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "120+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "45+ comments"
+      },
+      {
+        "label": "Control",
+        "value": "VLA Foundation Policy"
+      },
+      {
+        "label": "Autonomy",
+        "value": "Multi-Hour Shifts"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=50805124"
+      }
+    ]
+  },
+  {
     "id": "rss-9376288",
     "title": "Apple could build an App Store for AI agents",
     "category": "Tech & AI",
@@ -741,264 +991,6 @@
       {
         "label": "Read on The Verge",
         "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license"
-      }
-    ]
-  },
-  {
-    "id": "hn-50774578",
-    "title": "Mistral Vibe: The coding agent for chonky codebases",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://mistral.ai/products/vibe/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Vibe (formerly Le Chat) is Mistral",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "385+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "131+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://mistral.ai/products/vibe/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50774578"
-      }
-    ]
-  },
-  {
-    "id": "hn-50780145",
-    "title": "Open Music Theory",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "security",
-    "source": "Hacker News",
-    "url": "https://viva.pressbooks.pub/openmusictheory/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Open Music Theory is a natively-online open educational resource intended to serve as the primary text and workbook for undergraduate music theory curricula.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "129+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "22+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
-    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://viva.pressbooks.pub/openmusictheory/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50780145"
-      }
-    ]
-  },
-  {
-    "id": "hn-50780294",
-    "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
-    "category": "Reasoning & LLMs",
-    "categoryColor": "#3b82f6",
-    "badge": "🔥 Breakthrough",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "A rotation and one global scale, fit in closed form, let one LLM use another’s representations. We test the Platonic Representation Hypothesis on factual recall across 12 LLMs.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "58+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "5+ comments"
-      },
-      {
-        "label": "Model Focus",
-        "value": "Frontier Reasoning"
-      },
-      {
-        "label": "Ecosystem",
-        "value": "Open / API"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50780294"
-      }
-    ]
-  },
-  {
-    "id": "hn-50780464",
-    "title": "Practical Quantum Safe Bitcoin",
-    "category": "Quantum & Frontier",
-    "categoryColor": "#8b5cf6",
-    "badge": "🔬 Frontier",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://github.com/EspressoSystems/PQSB",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Contribute to EspressoSystems/PQSB development by creating an account on GitHub.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "34+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "23+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Fault-Tolerant Qubits"
-      },
-      {
-        "label": "Advantage",
-        "value": "Exponential Speedup"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://github.com/EspressoSystems/PQSB"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50780464"
-      }
-    ]
-  },
-  {
-    "id": "hn-50780803",
-    "title": "Time to Replace the Managers with AI?",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://openexecutive.ai",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "An executive, not an assistant",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "24+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "26+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://openexecutive.ai"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50780803"
-      }
-    ]
-  },
-  {
-    "id": "hn-50781274",
-    "title": "A Statement on Replacing Ed25519, and on Quantum-Secure Polyproto",
-    "category": "Quantum & Frontier",
-    "categoryColor": "#8b5cf6",
-    "badge": "🔬 Frontier",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 9 points and 3 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "9+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "3+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Fault-Tolerant Qubits"
-      },
-      {
-        "label": "Advantage",
-        "value": "Exponential Speedup"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://polyproto.org/blog/2026/12/04/pqc-situation/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=50781274"
       }
     ]
   }
