@@ -1,5 +1,559 @@
 [
   {
+    "id": "rss-7694444",
+    "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+    "category": "Cybersecurity & Safety",
+    "categoryColor": "#ef4444",
+    "badge": "🛡 Security",
+    "diagramHint": "security",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it leaves from the Gulf Coast and passes near Cuba.",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Threat Vector",
+        "value": "Adversarial / Exploitation"
+      },
+      {
+        "label": "Defense Tier",
+        "value": "Immediate Mitigation"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by The Verge. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs"
+      }
+    ]
+  },
+  {
+    "id": "rss-171969",
+    "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, he said, \"We're such retards. Humans are so",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      }
+    ]
+  },
+  {
+    "id": "rss-9669481",
+    "title": "The Beats Powerbeats Pro 2 are $80 off, marking a new low price",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "reasoning",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "If getting more exercise is on your list of New Year’s resolutions, some of our favorite fitness earbuds, the Beats Powerbeats Pro 2, have dropped to a new low price. Now through December 31st, you can buy the black-and-gray model for $169.99 ($80 off) at Best Buy. Other colors are also on sale for $10",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in The Verge's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale"
+      }
+    ]
+  },
+  {
+    "id": "rss-3684813",
+    "title": "PlayStation has been training AI on your personal data for months",
+    "category": "Cybersecurity & Safety",
+    "categoryColor": "#ef4444",
+    "badge": "🛡 Security",
+    "diagramHint": "security",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 26th, Sony's updated privacy policy allows it",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Threat Vector",
+        "value": "Adversarial / Exploitation"
+      },
+      {
+        "label": "Defense Tier",
+        "value": "Immediate Mitigation"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by The Verge. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      }
+    ]
+  },
+  {
+    "id": "rss-5576475",
+    "title": "Claude’s office suite is a logical step toward workplace slopification",
+    "category": "Reasoning & LLMs",
+    "categoryColor": "#3b82f6",
+    "badge": "🔥 Breakthrough",
+    "diagramHint": "reasoning",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Claude's version of Google Docs makes perfect sense. If you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But something slippery nagged at me as I tried using Claude's office suite over the",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Model Focus",
+        "value": "Frontier Reasoning"
+      },
+      {
+        "label": "Ecosystem",
+        "value": "Open / API"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in The Verge's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+      }
+    ]
+  },
+  {
+    "id": "rss-5484242",
+    "title": "A guide to Congress’ big plans for Big Tech",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "The Verge",
+    "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Democrats talked a big game in the 2026 midterm elections about Big Tech and AI regulation. Come January 3rd, they'll get a chance to put those plans into action. The election was dominated by messaging about accountability and affordability, some of which was connected to fears about AI data centers raising energy rates and tech",
+    "keyMetrics": [
+      {
+        "label": "Source",
+        "value": "The Verge"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Read on The Verge",
+        "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers"
+      }
+    ]
+  },
+  {
+    "id": "hn-51105330",
+    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+    "category": "Open Source & Web",
+    "categoryColor": "#ec4899",
+    "badge": "🌐 Open Tech",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://github.com/simeronAI/marlin",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Marlin: Parameter-free recurrent KV memory for looped language models (arXiv:2612.39723) - simeronAI/marlin",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "498+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "126+ comments"
+      },
+      {
+        "label": "Execution",
+        "value": "Zero-Egress Client"
+      },
+      {
+        "label": "License",
+        "value": "Permissive / Apache 2.0"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://github.com/simeronAI/marlin"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51105330"
+      }
+    ]
+  },
+  {
+    "id": "hn-51106581",
+    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+    "category": "Tech Leadership & Governance",
+    "categoryColor": "#f59e0b",
+    "badge": "🏛 Governance",
+    "diagramHint": "governance",
+    "source": "Hacker News",
+    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "TOKYO -- Masahiro Hara developed the QR code, the two-dimensional code now used around the world to read information quickly with smartphones and othe",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "270+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "33+ comments"
+      },
+      {
+        "label": "Corporate Focus",
+        "value": "Executive Governance"
+      },
+      {
+        "label": "Market Impact",
+        "value": "Capital & Strategic Realignment"
+      }
+    ],
+    "technicalDeepDive": "Corporate governance and strategic reporting from Hacker News highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
+    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51106581"
+      }
+    ]
+  },
+  {
+    "id": "hn-51105149",
+    "title": "The next wave of software innovation will come from removing layers",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "In this article, I argue that the next wave of software innovation will come from removing layers of abstraction rather than adding new ones, which goes against the historical precedent.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "219+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "116+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51105149"
+      }
+    ]
+  },
+  {
+    "id": "hn-51108351",
+    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
+    "category": "Cybersecurity & Safety",
+    "categoryColor": "#ef4444",
+    "badge": "🛡 Security",
+    "diagramHint": "security",
+    "source": "Hacker News",
+    "url": "https://pentester.ca/blog/troomi",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "How I found that any Troomi subscriber could access any child's call logs, contacts, device settings, and Google accounts, escalate to admin, and push malware to every Troomi phone via unsecured API endpoints. Reported December 2025. Ghosted after January 2026.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "160+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "57+ comments"
+      },
+      {
+        "label": "Threat Vector",
+        "value": "Adversarial / Exploitation"
+      },
+      {
+        "label": "Defense Tier",
+        "value": "Immediate Mitigation"
+      }
+    ],
+    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
+    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://pentester.ca/blog/troomi"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51108351"
+      }
+    ]
+  },
+  {
+    "id": "hn-51102137",
+    "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+    "category": "Dev Tools & Agents",
+    "categoryColor": "#22c55e",
+    "badge": "💻 Dev Tools",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://github.com/colombo-77/trapman",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Endless honeypot maze for AI attack agents. Contribute to colombo-77/Trapman development by creating an account on GitHub.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "96+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "12+ comments"
+      },
+      {
+        "label": "Verification",
+        "value": "Autonomous Test Passes"
+      },
+      {
+        "label": "Dev Efficiency",
+        "value": "50%+ Automation"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://github.com/colombo-77/trapman"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51102137"
+      }
+    ]
+  },
+  {
+    "id": "hn-51113632",
+    "title": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "The biggest AI artists on Spotify lost two thirds of their listeners between June and December 2026: 14.3 million down to 4.9 million. Who fell furthest, who held on, and the one that grew.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "77+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "76+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51113632"
+      }
+    ]
+  },
+  {
+    "id": "hn-51099688",
+    "title": "An image diffusion model inside a font",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "reasoning",
+    "source": "Hacker News",
+    "url": "https://glyphs.maxbridgland.com/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "Explore Neuron.ttf with 85 subjects in Harbor and pixel art in Trail. Try the earlier models and Max Bridgland’s TrueType game engine.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "20+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "3+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
+    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://glyphs.maxbridgland.com/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51099688"
+      }
+    ]
+  },
+  {
+    "id": "hn-51115249",
+    "title": "Beating Neural Nets with Code",
+    "category": "Tech & AI",
+    "categoryColor": "#6366f1",
+    "badge": "📰 Top Story",
+    "diagramHint": "system",
+    "source": "Hacker News",
+    "url": "https://trinkle23897.github.io/beating-neural-nets/",
+    "readTime": "4 min read",
+    "date": "Today • 6:00 AM",
+    "summary": "No neural nets. Nearly 10 points ahead of AlexNet on ImageNet.",
+    "keyMetrics": [
+      {
+        "label": "HN Points",
+        "value": "5+ upvotes"
+      },
+      {
+        "label": "Discussions",
+        "value": "0+ comments"
+      },
+      {
+        "label": "Domain",
+        "value": "Emerging Tech"
+      },
+      {
+        "label": "Edition",
+        "value": "6:00 AM Daily"
+      }
+    ],
+    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
+    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
+    "resources": [
+      {
+        "label": "Original Article / Project",
+        "url": "https://trinkle23897.github.io/beating-neural-nets/"
+      },
+      {
+        "label": "Hacker News Discussion",
+        "url": "https://news.ycombinator.com/item?id=51115249"
+      }
+    ]
+  },
+  {
     "id": "rss-3347257",
     "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
     "category": "Tech & AI",
@@ -421,568 +975,6 @@
       {
         "label": "Hacker News Discussion",
         "url": "https://news.ycombinator.com/item?id=51094636"
-      }
-    ]
-  },
-  {
-    "id": "hn-51099528",
-    "title": "AI Is Making Everything Sound the Same",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 81 points and 35 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "81+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "35+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51099528"
-      }
-    ]
-  },
-  {
-    "id": "hn-51071582",
-    "title": "NetBSD: The operating system that refuses to retire",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://yespress.io/netbsd",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 57 points and 24 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "57+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "24+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://yespress.io/netbsd"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51071582"
-      }
-    ]
-  },
-  {
-    "id": "hn-51098063",
-    "title": "DeFormer: Latent-Based Music Source Separation Beyond Four Stems",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "security",
-    "source": "Hacker News",
-    "url": "https://facebookresearch.github.io/DeFormer/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "DeFormer separates a music mixture into twelve instrument-family stems in a single forward pass, by separating inside a shared latent with joint time-frequency attention.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "34+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "6+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by Hacker News. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
-    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://facebookresearch.github.io/DeFormer/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51098063"
-      }
-    ]
-  },
-  {
-    "id": "hn-51079151",
-    "title": "Show HN: gpucc – A C compiler that runs on the GPU",
-    "category": "AI Hardware & Chips",
-    "categoryColor": "#10b981",
-    "badge": "⚡️ Hardware",
-    "diagramHint": "hardware",
-    "source": "Hacker News",
-    "url": "https://github.com/kklemon/gpucc",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "An experimental fully GPU-based C compiler. Contribute to kklemon/gpucc development by creating an account on GitHub.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "13+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "1+ comments"
-      },
-      {
-        "label": "Fabrication",
-        "value": "Advanced Node"
-      },
-      {
-        "label": "Efficiency",
-        "value": "High FLOPS/Watt"
-      }
-    ],
-    "technicalDeepDive": "Hardware engineering breakdown examines advanced fabrication nodes, memory bandwidth constraints (HBM3e/CXL), thermal design power (TDP), and interconnect scale-out fabrics detailed in Hacker News's report.",
-    "industryImpact": "Impacts hyperscale datacenter procurement cycles, silicon supply chains, and compute cluster efficiency across frontier AI labs.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://github.com/kklemon/gpucc"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51079151"
-      }
-    ]
-  },
-  {
-    "id": "rss-5876372",
-    "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "security",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town. I tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027 Mercedes-Benz GLC",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Technical threat analysis centers on the underlying attack surface, exploitation mechanics, and privilege escalation vulnerabilities reported by The Verge. Security teams recommend immediate patch deployment, defensive boundary audits, and continuous protocol monitoring.",
-    "industryImpact": "High operational urgency across DevSecOps teams and cloud infrastructure engineers to remediate vulnerable endpoints before automated adversarial weaponization.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/transportation/1061145/europe-evs-bmw-ix3-mercedes-glc-us-tariffs"
-      }
-    ]
-  },
-  {
-    "id": "rss-7056374",
-    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his friends, it said, had been working on a \"dialed\" Negroni recipe.",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni"
-      }
-    ]
-  },
-  {
-    "id": "rss-2234288",
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "category": "Tech Leadership & Governance",
-    "categoryColor": "#f59e0b",
-    "badge": "🏛 Governance",
-    "diagramHint": "governance",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Corporate Focus",
-        "value": "Executive Governance"
-      },
-      {
-        "label": "Market Impact",
-        "value": "Capital & Strategic Realignment"
-      }
-    ],
-    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
-    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth"
-      }
-    ]
-  },
-  {
-    "id": "rss-3119002",
-    "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-    "category": "Open Source & Web",
-    "categoryColor": "#ec4899",
-    "badge": "🌐 Open Tech",
-    "diagramHint": "system",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Execution",
-        "value": "Zero-Egress Client"
-      },
-      {
-        "label": "License",
-        "value": "Permissive / Apache 2.0"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from The Verge outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
-      }
-    ]
-  },
-  {
-    "id": "rss-4454364",
-    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
-    "category": "Tech Leadership & Governance",
-    "categoryColor": "#f59e0b",
-    "badge": "🏛 Governance",
-    "diagramHint": "governance",
-    "source": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\" A variety of Meta employees are quoted across the filing, which was",
-    "keyMetrics": [
-      {
-        "label": "Source",
-        "value": "The Verge"
-      },
-      {
-        "label": "Corporate Focus",
-        "value": "Executive Governance"
-      },
-      {
-        "label": "Market Impact",
-        "value": "Capital & Strategic Realignment"
-      }
-    ],
-    "technicalDeepDive": "Corporate governance and strategic reporting from The Verge highlights executive stewardship, operational continuity, and shareholder confidence. Analysts and institutional stakeholders are scrutinizing executive succession plans, capital reallocations, and margin resilience as leadership navigates this organizational juncture.",
-    "industryImpact": "Signals critical shifts in corporate direction, market valuation stability, and strategic partnerships across major industry vendors and enterprise clients.",
-    "resources": [
-      {
-        "label": "Read on The Verge",
-        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
-      }
-    ]
-  },
-  {
-    "id": "hn-51073598",
-    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "hardware",
-    "source": "Hacker News",
-    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Nvidia...",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "397+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "307+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Hardware engineering breakdown examines advanced fabrication nodes, memory bandwidth constraints (HBM3e/CXL), thermal design power (TDP), and interconnect scale-out fabrics detailed in Hacker News's report.",
-    "industryImpact": "Impacts hyperscale datacenter procurement cycles, silicon supply chains, and compute cluster efficiency across frontier AI labs.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51073598"
-      }
-    ]
-  },
-  {
-    "id": "hn-51073734",
-    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://tinyapps.org/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 369 points and 79 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "369+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "79+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://tinyapps.org/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51073734"
-      }
-    ]
-  },
-  {
-    "id": "hn-51079804",
-    "title": "AI in 2050: Three obsessions and a utopia",
-    "category": "Tech & AI",
-    "categoryColor": "#6366f1",
-    "badge": "📰 Top Story",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Professor Bernhard Schölkopf FRS looks to the future of AI.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "106+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "59+ comments"
-      },
-      {
-        "label": "Domain",
-        "value": "Emerging Tech"
-      },
-      {
-        "label": "Edition",
-        "value": "6:00 AM Daily"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51079804"
-      }
-    ]
-  },
-  {
-    "id": "hn-51079811",
-    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
-    "category": "Dev Tools & Agents",
-    "categoryColor": "#22c55e",
-    "badge": "💻 Dev Tools",
-    "diagramHint": "system",
-    "source": "Hacker News",
-    "url": "https://echo.ls/smb1-ace/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 70 points and 20 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "70+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "20+ comments"
-      },
-      {
-        "label": "Verification",
-        "value": "Autonomous Test Passes"
-      },
-      {
-        "label": "Dev Efficiency",
-        "value": "50%+ Automation"
-      }
-    ],
-    "technicalDeepDive": "Detailed analysis from Hacker News outlines the core architectural milestones, developer workflow enhancements, and engineering considerations driving this development.",
-    "industryImpact": "Informs technological roadmap planning and resource allocation for technical leads, founders, and software engineering teams.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://echo.ls/smb1-ace/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51079811"
-      }
-    ]
-  },
-  {
-    "id": "hn-51079145",
-    "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-    "category": "Reasoning & LLMs",
-    "categoryColor": "#3b82f6",
-    "badge": "🔥 Breakthrough",
-    "diagramHint": "reasoning",
-    "source": "Hacker News",
-    "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-    "readTime": "4 min read",
-    "date": "Today • 6:00 AM",
-    "summary": "Currently trending #1 on Hacker News with 53 points and 2 in-depth community comments exploring implementation edge cases and developer adoption.",
-    "keyMetrics": [
-      {
-        "label": "HN Points",
-        "value": "53+ upvotes"
-      },
-      {
-        "label": "Discussions",
-        "value": "2+ comments"
-      },
-      {
-        "label": "Model Focus",
-        "value": "Frontier Reasoning"
-      },
-      {
-        "label": "Ecosystem",
-        "value": "Open / API"
-      }
-    ],
-    "technicalDeepDive": "Architectural analysis focuses on model parameter efficiency, inference throughput, and reasoning benchmarks highlighted in Hacker News's briefing. Technical teams are assessing training stability, compute scalability, and downstream integration trade-offs against frontier baselines.",
-    "industryImpact": "Expands practical capabilities for AI researchers and developers seeking state-of-the-art inference efficiency and accelerated deployment pipelines.",
-    "resources": [
-      {
-        "label": "Original Article / Project",
-        "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/"
-      },
-      {
-        "label": "Hacker News Discussion",
-        "url": "https://news.ycombinator.com/item?id=51079145"
       }
     ]
   }
